@@ -779,6 +779,7 @@ a.project-label::after {
     border-radius: 4px;
     overflow: hidden;
 }
+.ticket + .ticket { margin-top: 20px; }
 .ticket-stub {
     display: flex;
     flex-direction: column;
